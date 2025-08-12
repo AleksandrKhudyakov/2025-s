@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<!--[if IE 8 ]><html dir="{{ direction }}" lang="{{ lang }}" class="ie8"><![endif]-->
+<!--[if IE 9 ]><html dir="{{ direction }}" lang="{{ lang }}" class="ie9"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!-->
+<html dir="{{ direction }}" lang="{{ lang }}">
+<!--<![endif]-->
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>{{ title }}</title>
+{% if robots %}
+<meta name="robots" content="{{ robots }}" />
+{% endif %}
+<base href="{{ base }}" />
+{% if description %}
+<meta name="description" content="{{ description }}" />
+{% endif %}
+{% if keywords %}
+<meta name="keywords" content="{{ keywords }}" />
+{% endif %}
+
+<script
+  src="https://code.jquery.com/jquery-3.7.1.min.js"
+  integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+  crossorigin="anonymous">
+</script>
+
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
+
+<link href="catalog/view/theme/default/stylesheet/stylesheet.css" rel="stylesheet">
+
+{% for style in styles %}
+<link href="{{ style.href }}" type="text/css" rel="{{ style.rel }}" media="{{ style.media }}" />
+{% endfor %}
+{% for script in scripts %}
+<script src="{{ script }}" type="text/javascript"></script>
+{% endfor %}
+<script src="catalog/view/javascript/common.js" type="text/javascript"></script>
+{% for link in links %}
+<link href="{{ link.href }}" rel="{{ link.rel }}" />
+{% endfor %}
+{% for analytic in analytics %}
+{{ analytic }}
+{% endfor %}
+</head>
+<body>
+<header class="header">
+    <div class="container">
+      <div class="header__inner">
+    
+        <a href="#" class="logo header__logo ">
+          <img class="logo__img" width="159" height="159" alt="Лого Цитолаб" src="{{ logo }}">
+          <div class="logo__information">
+            <span class="logo__name">Цитолаб</span>
+          </div>
+        </a>
+
+        <a href="http://laboratory/index.php?route=product/category&path=20" class="header__category hidden-xs hidden-sm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M15.5 5C13.567 5 12 6.567 12 8.5C12 10.433 13.567 12 15.5 12C17.433 12 19 10.433 19 8.5C19 6.567 17.433 5 15.5 5ZM10 8.5C10 5.46243 12.4624 3 15.5 3C18.5376 3 21 5.46243 21 8.5C21 9.6575 20.6424 10.7315 20.0317 11.6175L22.7071 14.2929L21.2929 15.7071L18.6175 13.0317C17.7315 13.6424 16.6575 14 15.5 14C12.4624 14 10 11.5376 10 8.5ZM3 4H8V6H3V4ZM3 11H8V13H3V11ZM21 18V20H3V18H21Z"></path></svg>Анализы</a>
+        
+        <div class="dropdown visible-md visible-lg">
+          <button class="dropdown__title dropdown-toggle" type="button" id="dropdownMenu1" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
+           Симферополь
+            <span class="caret"></span>
+          </button>
+          <div class="dropdown-menu" aria-labelledby="dropdownMenu1">
+          <div class="dropdown__content">
+                <div class="header__address">
+                  <div class="header__address-number">Пункт забора №1</div>
+                  <div class="header__address-location">ул.Балаклавская 68, этаж 3, кабинет 315</div>
+                   <a href="tel:{{ telephone }}" class="header__address-telephone">
+                    {{ telephone }}
+                  </a>
+                  <div class="header__address-time">ПН-ПТ: 8:00 - 17:00<br> СБ: 8:00 - 11:00</div>
+                </div>
+                <div class="header__address">
+                  <div class="header__address-number">Пункт забора №2</div>
+                  <div class="header__address-location">ул.Ленинградская 36/6</div>
+                   <a href="tel:+79783170167" class="header__address-telephone">
+                    +7 978 317 01 67
+                  </a>
+                  <div class="header__address-time">ПН-ПТ: 8:00 - 15:00<br> СБ: 8:00 - 11:00</div>
+                </div>
+              </div>
+          </div>
+        </div>
+
+        <div class="dropdown visible-md visible-lg">
+          <button class="dropdown__title dropdown-toggle" type="button" id="dropdownMenu2" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
+            Информация
+            <span class="caret"></span>
+          </button>
+          <div class="dropdown-menu" aria-labelledby="dropdownMenu2">
+          
+              <div class="dropdown__content">
+                 <nav class="header__menu">
+                  <ul class="header__menu-list">
+                    <li class="header__menu-item">
+                      <a href="" class="header__menu-link">
+                        О лаборатории
+                      </a>
+                    </li>
+                    <li class="header__menu-item">
+                      <a href="" class="header__menu-link">
+                        Акции и скидки
+                      </a>
+                    </li>
+                    <li class="header__menu-item">
+                      <a href="" class="header__menu-link">
+                        Документы
+                      </a>
+                    </li>
+                    <li class="header__menu-item">
+                      <a href="" class="header__menu-link">
+                        Вакансии
+                      </a>
+                    </li>
+                    <li class="header__menu-item">
+                      <a href="" class="header__menu-link">
+                        Контакты
+                      </a>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+          </div>
+        </div>
+    
+       
+        {{ search }}
+
+        <a class="header__profile  hidden-mobile" href="{{ login }}">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="">
+            <path
+              d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM12.1597 16C10.1243 16 8.29182 16.8687 7.01276 18.2556C8.38039 19.3474 10.114 20 12 20C13.9695 20 15.7727 19.2883 17.1666 18.1081C15.8956 16.8074 14.1219 16 12.1597 16ZM12 4C7.58172 4 4 7.58172 4 12C4 13.8106 4.6015 15.4807 5.61557 16.8214C7.25639 15.0841 9.58144 14 12.1597 14C14.6441 14 16.8933 15.0066 18.5218 16.6342C19.4526 15.3267 20 13.7273 20 12C20 7.58172 16.4183 4 12 4ZM12 5C14.2091 5 16 6.79086 16 9C16 11.2091 14.2091 13 12 13C9.79086 13 8 11.2091 8 9C8 6.79086 9.79086 5 12 5ZM12 7C10.8954 7 10 7.89543 10 9C10 10.1046 10.8954 11 12 11C13.1046 11 14 10.1046 14 9C14 7.89543 13.1046 7 12 7Z">
+            </path>
+          </svg>
+        </a>
+
+        {{ cart }}
+        
+        <div class="mobile-burger hidden-md hidden-lg">
+          <span class="mobile-burger__line"></span>
+          <span class="mobile-burger__line"></span>
+          <span class="mobile-burger__line"></span>
+        </div>
+        <div class="mobile-menu">
+              <nav class="mobile-menu__nav">
+                  <ul class="mobile-menu__list">
+                    <li class="mobile-menu__item">
+                      <a href="http://laboratory/index.php?route=product/category&path=20" class="mobile-menu__link"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M15.5 5C13.567 5 12 6.567 12 8.5C12 10.433 13.567 12 15.5 12C17.433 12 19 10.433 19 8.5C19 6.567 17.433 5 15.5 5ZM10 8.5C10 5.46243 12.4624 3 15.5 3C18.5376 3 21 5.46243 21 8.5C21 9.6575 20.6424 10.7315 20.0317 11.6175L22.7071 14.2929L21.2929 15.7071L18.6175 13.0317C17.7315 13.6424 16.6575 14 15.5 14C12.4624 14 10 11.5376 10 8.5ZM3 4H8V6H3V4ZM3 11H8V13H3V11ZM21 18V20H3V18H21Z"></path></svg>Анализы</a>
+                    </li>
+                    <li class="mobile-menu__item">
+                      <a href="" class="mobile-menu__link">
+                        О лаборатории
+                      </a>
+                    </li>
+                    <li class="mobile-menu__item">
+                      <a href="" class="mobile-menu__link">
+                        Акции и скидки
+                      </a>
+                    </li>
+                    <li class="mobile-menu__item">
+                      <a href="" class="mobile-menu__link">
+                        Документы
+                      </a>
+                    </li>
+                    <li class="mobile-menu__item">
+                      <a href="" class="mobile-menu__link">
+                        Вакансии
+                      </a>
+                    </li>
+                    <li class="mobile-menu__item">
+                      <a href="" class="mobile-menu__link">
+                        Контакты
+                      </a>
+                    </li>
+                  </ul>
+                </nav>
+
+              
+              <div class="mobile-menu__content">
+                <div class="mobile-menu__address">
+                  <div class="mobile-menu__address-location">ул.Балаклавская 68, этаж 3, кабинет 315</div>
+                   <a href="tel:{{ telephone }}" class="mobile-menu__address-telephone">
+                    {{ telephone }}
+                  </a>
+                </div>
+                <div class="mobile-menu__address">
+                  <div class="mobile-menu__address-location">ул.Ленинградская 36/6</div>
+                   <a href="tel:+79783170167" class="mobile-menu__address-telephone">
+                    +7 978 317 01 67
+                  </a>
+                </div>
+              </div>
+        </div>
+
+        <div class="yadnex header__yandex  hidden-mobile">
+          <iframe src="https://yandex.ru/sprav/widget/rating-badge/64455151949?type=rating" width="150" height="50"
+            frameborder="0">
+          </iframe>
+        </div>
+        </div>
+    </div>
+  </header>
+
